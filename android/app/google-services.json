@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "678763210180",
+    "project_id": "saftey-app-36bba",
+    "storage_bucket": "saftey-app-36bba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:678763210180:android:49f99ac20448950717b091",
+        "android_client_info": {
+          "package_name": "com.example.smart_comunity_saftey_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfcraCqAj0EcaaZLNq_TCLNuzmTvYxVRU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
